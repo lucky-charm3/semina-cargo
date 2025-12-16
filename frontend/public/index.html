@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Semina Cargo — AMIS</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+</head>
+<body>
+    
+<header>
+  <div>
+    <h1 style="margin:0;font-size:18px">Semina Cargo — AMIS</h1>
+    <div class="small">Modular System v2.0</div>
+  </div>
+  <div id="hdrRight" class="small"></div>
+</header>
+
+<div class="container">
+
+  <div id="loginCard" class="card">
+    <h2>Sign in</h2>
+    <div style="margin-top:12px" class="row">
+      <input id="loginUser" placeholder="username" style="width:60%">
+      <input id="loginPass" placeholder="password" type="password" style="width:40%">
+    </div>
+    <div style="margin-top:12px" class="row">
+      <button class="btn" id="btnLogin">Login</button>
+    </div>
+    <div id="loginError" style="margin-top:10px;color:#b00020"></div>
+  </div>
+
+  <div id="app" class="hidden">
+    <div class="card row" style="justify-content:space-between;align-items:center">
+      <div><strong id="welcomeRole"></strong><div class="small" id="welcomeUser"></div></div>
+      <div id="topButtons" class="nav"></div>
+    </div>
+
+    <div id="pages">
+        <div id="page_dashboard" class="card page hidden"></div>
+        <div id="page_shipments" class="card page hidden"></div>
+        <div id="page_finance" class="card page hidden"></div>
+        <div id="page_accounting" class="card page hidden"></div>
+        <div id="page_users" class="card page hidden"></div>
+    </div>
+  </div>
+</div>
+
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
